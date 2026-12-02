@@ -9,7 +9,6 @@ body {
 
 h1 { /* this is the large title */
 	color: transparent;
-	font-family: 'Roboto', sans-serif;
 	font-size: 6em;
 	text-align: center;
 	text-shadow:
@@ -73,8 +72,7 @@ section {
 }
 
 header, footer {
-	background-color: #90E900;
-	background-image: linear-gradient(141deg, #9fb8ad 0%, #1fc8db 51%, #2cb5e8 75%);
+	background-image: linear-gradient(141deg, #9FB8AD 0%, #1FC8DB 51%, #2CB5E8 75%);
 
 	height: 80px;
 
@@ -102,7 +100,12 @@ header, footer {
 
 .nav-section { /* Sandwiched between */
 	width: 25%;
-	min-width: calc(666px * 35 / 100);
+	/* min-width keeps items from crowding */
+	min-width: calc(666px * 35%);
+}
+
+.nav-section > ul {
+	width: 100%;
 
 	display: inline-flex;
 	flex-direction: row;
@@ -112,10 +115,6 @@ header, footer {
 
 img.logo {
 	height: 60px;
-}
-
-img.logo * {
-	fill: white;
 }
 
   /*-----------------*/

@@ -6,6 +6,7 @@
 *.cmd text eol=crlf
 
 # Images
+*.gif binary
 *.png binary
 *.jpg binary
 *.jpeg binary
